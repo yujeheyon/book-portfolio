@@ -1,0 +1,9 @@
+servlet\BookCreateServlet.class
+model\BookRepository.class
+model\DBConnection.class
+servlet\BookDetailServlet.class
+model\Book.class
+test\BookTest.class
+servlet\BookImageServlet.class
+test\DBTest.class
+servlet\BookListServlet.class
